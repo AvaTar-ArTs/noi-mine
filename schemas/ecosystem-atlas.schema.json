@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://noi-mine.local/schemas/ecosystem-atlas.schema.json",
+  "type": "object",
+  "required": ["schema_version", "records"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["record_id", "path", "role", "evidence_state", "concept_current", "relation", "next_gate"],
+        "properties": {
+          "record_id": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+          "path": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+          "role": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+          "evidence_state": {"enum": ["observed", "declared", "inherited", "inferred", "possible", "unknown", "not_inspected"]},
+          "concept_current": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+          "relation": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"},
+          "next_gate": {"type": "string", "minLength": 1, "pattern": ".*\\S.*"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

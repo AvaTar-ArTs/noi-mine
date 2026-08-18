@@ -1,0 +1,68 @@
+{
+  "schema_version": "0.1",
+  "records": [
+    {
+      "record_id": "noi-installed-surface",
+      "path": "/Applications/Noi.app",
+      "role": "desktop-interaction-surface",
+      "evidence_state": "observed",
+      "concept_current": "encounter-adapter",
+      "relation": "browser-workspace and session surface for the continuity bridge",
+      "next_gate": "audit the documented noi CLI read-only before capture integration"
+    },
+    {
+      "record_id": "creativeos-ideomine-handoff",
+      "path": "/Users/steven/ideo-mcp/iDeoMine-Handoff.md",
+      "role": "architecture-handoff",
+      "evidence_state": "declared",
+      "concept_current": "stateful-creative-os",
+      "relation": "provider semantics, project state, prompt and asset lineage",
+      "next_gate": "run bounded local tests and inspect current manifests"
+    },
+    {
+      "record_id": "creativeos-mcp-handoff",
+      "path": "/Users/steven/ideo-mcp/CreativeOS-MCP/HANDOFF.md",
+      "role": "provider-neutral-runtime-handoff",
+      "evidence_state": "declared",
+      "concept_current": "creative-lineage-runtime",
+      "relation": "provider adapters, SQLite provenance, workflows and gated invocation",
+      "next_gate": "verify current runtime tests and persistence behavior"
+    },
+    {
+      "record_id": "agent-skills-ecosystem",
+      "path": "/Users/steven/.agent-skills/ECOSYSTEM.md",
+      "role": "capability-library-overview",
+      "evidence_state": "declared",
+      "concept_current": "cross-host-capability-control-plane",
+      "relation": "canonical skills, agents, hooks, memory and projections",
+      "next_gate": "compare declared authority with current resolver behavior"
+    },
+    {
+      "record_id": "capability-registry",
+      "path": "/Users/steven/diGiTaLdiVe/my-supremepowers/docs/CAPABILITY_REGISTRY.md",
+      "role": "capability-governance-record",
+      "evidence_state": "observed",
+      "concept_current": "functional-capability-identity",
+      "relation": "staging, canonical-direction and no-auto-import rules",
+      "next_gate": "derive redacted capability records without importing transcripts"
+    },
+    {
+      "record_id": "conversation-savepoints",
+      "path": "/Users/steven/iterm2/content-universe-audit/docs/CONVERSATION_SAVEPOINT_AUDIT.md",
+      "role": "lineage-audit",
+      "evidence_state": "observed",
+      "concept_current": "conversation-continuity-and-savepoints",
+      "relation": "historical checkpoints, lost concepts and preservation boundaries",
+      "next_gate": "select one savepoint family for metadata-only continuation packaging"
+    },
+    {
+      "record_id": "home-search-index",
+      "path": "/Users/steven/noi-mine/docs/home-topic-search-2026-08-18.csv",
+      "role": "bounded-discovery-index",
+      "evidence_state": "observed",
+      "concept_current": "ecosystem-discovery",
+      "relation": "path-level candidates from ripgrep and exact fzf filtering",
+      "next_gate": "deduplicate by lineage and promote only reviewed primary sources"
+    }
+  ]
+}

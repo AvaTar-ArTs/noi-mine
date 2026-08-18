@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://noi-mine.local/schemas/intent-envelope.schema.json",
+  "type": "object",
+  "required": ["schema_version", "role_id", "requested_output", "source", "provenance", "input_package"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "role_id": {"type": "string", "minLength": 1},
+    "requested_output": {"type": "string", "minLength": 1},
+    "source": {"type": "object"},
+    "provenance": {"type": "object", "required": ["source_type"]},
+    "input_package": {"$ref": "conversation-package.schema.json"}
+  },
+  "additionalProperties": false
+}

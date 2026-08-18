@@ -1,0 +1,3041 @@
+{
+  "directories": 193627,
+  "error_sample": [],
+  "errors": 0,
+  "extensions": {
+    ".*": 2,
+    ".0": 28,
+    ".0-macos-x86_64": 1,
+    ".0-override": 1,
+    ".034120259b12c9cf6a97d63ede3ae2d1": 1,
+    ".0_with_llvm-exception": 1,
+    ".1": 167,
+    ".1 (master-clean csv s": 1,
+    ".12": 4,
+    ".13": 10,
+    ".13-config": 2,
+    ".14": 12,
+    ".1781953828": 1,
+    ".1786166952": 1,
+    ".1786166961": 1,
+    ".1786169168": 2,
+    ".1786169194": 1,
+    ".1786169225": 2,
+    ".1786169227": 1,
+    ".1786592023400": 1,
+    ".1786592083669": 1,
+    ".1786592540085": 1,
+    ".1786741934081": 1,
+    ".1786741994457": 1,
+    ".1786742221316": 1,
+    ".1786848430835": 1,
+    ".1786848492082": 1,
+    ".179": 1,
+    ".1_toc": 1,
+    ".2": 5,
+    ".2026-08-10-092749": 1,
+    ".2026-08-11": 1,
+    ".20260515_162956": 1,
+    ".20260515_163437": 1,
+    ".20260515_175509": 1,
+    ".20260515_175902": 1,
+    ".20260515_181508": 1,
+    ".20260517_211244": 1,
+    ".20260620-112329": 15,
+    ".20260620-112400": 5,
+    ".20260620-112422": 4,
+    ".20260620-112444": 1,
+    ".20260620-112511": 2,
+    ".20260808_053914": 1,
+    ".20260808_054639": 1,
+    ".20260808_185604": 1,
+    ".20260808_185659": 1,
+    ".20260808_185807": 1,
+    ".20260808_190120": 1,
+    ".20260808_190212": 1,
+    ".20260808_190224": 1,
+    ".226": 1,
+    ".2532eabdd54cf4194fa2fb91ec10899b": 1,
+    ".3": 2,
+    ".382cb69dd4e33cd4c6f2589e0e9c1f17": 1,
+    ".39cd8ebd4bd793a666b9471be812b690": 1,
+    ".4": 1,
+    ".425dfbcd03fd65fc5c950b8673868798": 1,
+    ".47d450ca5edca287eef16de979f42b2d": 1,
+    ".5": 8,
+    ".571766e95f6b4c1f9bb46b20ec5c07c3": 1,
+    ".6": 1,
+    ".6474243c47e50bff6af8029da03fa6e0": 1,
+    ".67da5b1305ef9b254064e5b0891a73e9": 1,
+    ".6ddbac1143743a2d8584904e0c458fb9": 1,
+    ".7": 12,
+    ".8": 4,
+    ".811_toc": 1,
+    ".812_toc": 1,
+    ".813": 1,
+    ".813_toc": 1,
+    ".9": 1,
+    ".99-macos-x86_64": 1,
+    "._api_v2_bff_tts_stream-fw_taigsblrqhnedpuflcw6a": 1,
+    ".a": 22,
+    ".a99": 4,
+    ".aac": 1,
+    ".access": 1,
+    ".acm": 10,
+    ".acr": 1,
+    ".ad": 1,
+    ".adoc": 18,
+    ".ae": 1,
+    ".af": 6,
+    ".afm": 62,
+    ".ai": 68,
+    ".ai-agent": 4,
+    ".aifc": 1,
+    ".aiff": 1,
+    ".ajson": 437,
+    ".al": 16,
+    ".alfdb": 1,
+    ".alfredappearance": 1,
+    ".alfredworkflow": 5,
+    ".allinone": 1,
+    ".ani": 2,
+    ".apache": 31,
+    ".apache2": 2,
+    ".applescript": 44,
+    ".appxmanifest": 1,
+    ".arb": 343,
+    ".arff": 32,
+    ".asm": 60,
+    ".aspnetcertificatesentinel": 1,
+    ".astro": 54,
+    ".atn": 2,
+    ".au": 5,
+    ".avi": 2,
+    ".avif": 38,
+    ".ax": 2,
+    ".axaml": 4,
+    ".b8ace43fd461a08e7a88538014ea27d6": 1,
+    ".b99": 4,
+    ".backup": 843,
+    ".backup-20260114-034609": 1,
+    ".backup-20260807-082944": 1,
+    ".backup-20260807-083743": 1,
+    ".backup-before-dotfolder-hardening-20260419": 2,
+    ".backup1": 1,
+    ".backup2": 1,
+    ".backup_20260212_124629": 24,
+    ".backup_20260212_124630": 54,
+    ".backup_20260212_124631": 71,
+    ".backup_20260212_124632": 76,
+    ".backup_20260212_124633": 84,
+    ".backup_20260212_124634": 60,
+    ".backup_20260212_124635": 59,
+    ".backup_20260212_124636": 73,
+    ".backup_20260212_124637": 49,
+    ".backup_20260212_124638": 63,
+    ".backup_20260212_124639": 23,
+    ".backup_20260212_124640": 84,
+    ".backup_20260212_124641": 41,
+    ".backup_20260212_124642": 22,
+    ".backup_20260212_124643": 57,
+    ".backup_20260212_124644": 63,
+    ".backup_20260212_124645": 37,
+    ".backup_20260212_124646": 2,
+    ".bad": 3,
+    ".bak": 51,
+    ".bak-20260521-ollama-env": 1,
+    ".bak-20260521-ollama-setup": 1,
+    ".bak-20260709-authfix": 1,
+    ".bak2": 1,
+    ".bak_20251125_195654": 1,
+    ".bak_20260517": 1,
+    ".bak_copy": 1,
+    ".base": 6,
+    ".baseline": 7,
+    ".bash": 6,
+    ".bat": 142,
+    ".bats": 13,
+    ".bazel": 1,
+    ".bc1ec3035fdfb35d1670bda99d521667": 1,
+    ".bcp": 1,
+    ".before-mamba-helper-fix-20260807-074712": 2,
+    ".before-mamba-optin-20260807-070308": 1,
+    ".before-path-python-20260807-065447": 1,
+    ".before-python-router-final-20260807-072829": 1,
+    ".before-python-router-removal-20260807-072520": 1,
+    ".before-python-usersite-20260807-075138": 1,
+    ".bettertouchtool": 1,
+    ".bf": 3,
+    ".bfc": 1,
+    ".bib": 36,
+    ".bicep": 1,
+    ".bin": 127,
+    ".binarypb": 1,
+    ".blb": 26,
+    ".blob": 1,
+    ".bmp": 2,
+    ".bnf": 1,
+    ".bnk": 3,
+    ".bootstrap": 1,
+    ".boto": 1,
+    ".bplist": 1,
+    ".br": 6,
+    ".broken-worktree-pointer": 1,
+    ".broken_dart": 2,
+    ".bsd": 31,
+    ".bst": 35,
+    ".bttpresetzip": 1,
+    ".buckets": 12,
+    ".bugfix": 1,
+    ".build": 34,
+    ".bz2": 21,
+    ".bzl": 1,
+    ".c": 552,
+    ".ca": 2,
+    ".cabal": 1,
+    ".cache": 2,
+    ".cache-7": 4,
+    ".caf": 60,
+    ".car": 4,
+    ".cc": 246,
+    ".ccassist-backup-2026-08-08t11-38-09-587z": 1,
+    ".ccassist-backup-2026-08-08t11-38-09-589z": 1,
+    ".ccassist-backup-2026-08-08t11-38-09-590z": 1,
+    ".ccassist-backup-2026-08-08t11-38-09-592z": 1,
+    ".ccx": 5,
+    ".cert": 1,
+    ".certs": 1,
+    ".cff": 12,
+    ".cfg": 48,
+    ".cfm": 1,
+    ".chain": 1,
+    ".chatito": 1,
+    ".chromium": 1,
+    ".cjs": 249,
+    ".cjsx": 1,
+    ".cl": 71,
+    ".claude-plugin": 3,
+    ".clj": 61,
+    ".cljc": 31,
+    ".cljs": 554,
+    ".cloud": 2,
+    ".cloudphotodb": 1,
+    ".cloudphotodb-shm": 1,
+    ".cloudphotodb-wal": 1,
+    ".club": 1,
+    ".cmake": 77,
+    ".cmd": 32,
+    ".cn": 10,
+    ".cnf": 3,
+    ".co": 2,
+    ".code-profile": 4,
+    ".code-snippets": 7,
+    ".code-workspace": 9,
+    ".coffee": 1,
+    ".com": 491,
+    ".command": 8,
+    ".comp": 126,
+    ".computer": 1,
+    ".conf": 30,
+    ".config": 21,
+    ".consolidate": 4,
+    ".constant contact": 3,
+    ".content-research": 2,
+    ".cookie": 43,
+    ".costume": 88,
+    ".cpl": 10,
+    ".cpp": 1025,
+    ".crc": 7,
+    ".crl": 3,
+    ".crt": 4,
+    ".crx": 2,
+    ".cs": 1934,
+    ".csh": 15,
+    ".csl": 15,
+    ".cson": 12,
+    ".csproj": 17,
+    ".csprojme": 1,
+    ".csprojrem": 1,
+    ".csprojrm": 1,
+    ".css": 2245,
+    ".csv": 2832,
+    ".ctp": 1,
+    ".cts": 6,
+    ".ctypes": 1,
+    ".cu": 168,
+    ".cuh": 120,
+    ".cypher": 1,
+    ".d": 5,
+    ".d483549aedc03483b244042288d43c71f313d811a41138221e8da39feefd188a": 1,
+    ".dart": 11938,
+    ".dat": 14089,
+    ".data": 168,
+    ".db": 229,
+    ".db-journal": 15,
+    ".db-shm": 41,
+    ".db-wal": 43,
+    ".de": 3,
+    ".deb": 1,
+    ".dectest": 143,
+    ".def": 4,
+    ".default": 3,
+    ".deploy": 2,
+    ".der": 238,
+    ".description": 12,
+    ".desktop": 2,
+    ".dev": 8,
+    ".development": 1,
+    ".diff": 2,
+    ".directorystorefile": 8,
+    ".disabled": 1,
+    ".dist": 2,
+    ".dll": 1374,
+    ".dmg": 8,
+    ".doc": 1,
+    ".docker": 2,
+    ".dockerfile": 14,
+    ".doctree": 26,
+    ".docx": 106,
+    ".dot": 52,
+    ".dotnetfirstusesentinel": 1,
+    ".dotnetuserlevelcache": 3,
+    ".dotsettings": 3,
+    ".download": 1,
+    ".drawio": 6,
+    ".drv": 19,
+    ".ds": 4,
+    ".ds_store": 23,
+    ".dtd": 1,
+    ".dxf": 5,
+    ".dylib": 139,
+    ".edgelist": 1,
+    ".edn": 89,
+    ".edu": 4,
+    ".egg": 2,
+    ".ejs": 12,
+    ".el": 1,
+    ".elm": 2,
+    ".enc": 3,
+    ".ensure": 1,
+    ".entitlements": 73,
+    ".env": 195,
+    ".eot": 59,
+    ".eps": 55,
+    ".epub": 1,
+    ".err": 2,
+    ".errordata": 25,
+    ".es6": 1,
+    ".etag": 2,
+    ".eu": 2,
+    ".ex": 1,
+    ".example": 173,
+    ".example_cn": 2,
+    ".excalidraw": 8,
+    ".exe": 302,
+    ".expect": 58,
+    ".expect_short": 10,
+    ".expected": 5,
+    ".exr": 1,
+    ".external": 1,
+    ".extra": 14,
+    ".f": 66,
+    ".f90": 164,
+    ".f95": 2,
+    ".fbs": 2,
+    ".fcp": 1,
+    ".fingerprint": 1,
+    ".fish": 123,
+    ".fits": 3,
+    ".fixed": 1,
+    ".flac": 1,
+    ".flr": 2,
+    ".flv": 3,
+    ".fr": 2,
+    ".frag": 1,
+    ".from-27d2b86d72da": 4,
+    ".fs": 1,
+    ".fst": 2,
+    ".fxspuu": 1,
+    ".g": 1,
+    ".g4": 2,
+    ".gbnf": 3,
+    ".gdb": 1,
+    ".ged": 1,
+    ".gemini-agent": 15,
+    ".gemini-code-builder": 1,
+    ".gemspec": 390,
+    ".geojson": 8,
+    ".gg": 1,
+    ".ghblmw": 1,
+    ".gif": 497,
+    ".gitignore": 2,
+    ".gitignore_global": 1,
+    ".glade": 1,
+    ".glb": 1,
+    ".gleam": 1,
+    ".glsl": 21,
+    ".go": 862,
+    ".golden": 7,
+    ".gperf": 2,
+    ".gpg": 1,
+    ".gradle": 230,
+    ".graphml": 9,
+    ".groovy": 4,
+    ".group": 1,
+    ".gyp": 1,
+    ".gypi": 4,
+    ".gz": 236,
+    ".gzip": 5,
+    ".h": 15529,
+    ".haml": 1,
+    ".har": 7,
+    ".hash": 8,
+    ".hbs": 26,
+    ".hcl": 1,
+    ".header": 12,
+    ".heapsnapshot": 3,
+    ".heic": 39,
+    ".hh": 1,
+    ".history": 7,
+    ".hook": 7,
+    ".hot": 5,
+    ".hpp": 230,
+    ".hs": 3,
+    ".hsig": 1,
+    ".htm": 2,
+    ".html": 135846,
+    ".html_1": 1,
+    ".http": 34,
+    ".icm": 1,
+    ".icns": 13,
+    ".ico": 288,
+    ".id": 17,
+    ".identifier": 1,
+    ".idl": 1,
+    ".idx": 11,
+    ".il": 1,
+    ".iml": 34,
+    ".in": 53,
+    ".inc": 12,
+    ".indesign": 2,
+    ".indexarrays": 8,
+    ".indexbigdates": 8,
+    ".indexcompactdirectory": 8,
+    ".indexdirectory": 8,
+    ".indexgroups": 8,
+    ".indexhead": 8,
+    ".indexid": 8,
+    ".indexids": 8,
+    ".indexpositions": 8,
+    ".indexpositiontable": 8,
+    ".indexpostings": 8,
+    ".indexscores": 8,
+    ".indextermids": 8,
+    ".indexupdates": 4,
+    ".inf": 4,
+    ".info": 8,
+    ".ini": 157,
+    ".inl": 2,
+    ".ino": 1,
+    ".inv": 2,
+    ".io": 3,
+    ".ipynb": 99,
+    ".it": 2,
+    ".itermarchive": 195,
+    ".ithmb": 3,
+    ".itr": 1,
+    ".ivf-vector-indexes": 8,
+    ".j2": 66,
+    ".ja": 1,
+    ".jade": 1,
+    ".jar": 155,
+    ".java": 1236,
+    ".jekyll": 1,
+    ".jfc": 2,
+    ".jinja": 605,
+    ".jinja' as gallery_macros": 2,
+    ".jks": 1,
+    ".jl": 1,
+    ".jmespath": 6,
+    ".journal": 815,
+    ".jp": 1,
+    ".jpeg": 21083,
+    ".jpg": 35903,
+    ".jpg~": 1,
+    ".js": 20533,
+    ".js_": 2,
+    ".jsa": 2,
+    ".json": 238295,
+    ".json-bak": 1,
+    ".json5": 1,
+    ".jsonc": 7,
+    ".jsonl": 1201,
+    ".jsonld": 10,
+    ".jsx": 392,
+    ".key": 11,
+    ".kgdb": 3,
+    ".kgdb-shm": 3,
+    ".kgdb-wal": 3,
+    ".kitchen": 1,
+    ".kt": 77,
+    ".kts": 15,
+    ".lan": 2,
+    ".lark": 6,
+    ".last": 1,
+    ".lcov": 3,
+    ".ldb": 15,
+    ".lds": 2,
+    ".legacy_versions": 1,
+    ".less": 2,
+    ".lgpl": 1,
+    ".lhs": 1,
+    ".lib": 214,
+    ".license": 13,
+    ".linux": 1,
+    ".liquid": 7,
+    ".lisp": 2,
+    ".list": 289,
+    ".lld": 2,
+    ".loc": 1,
+    ".local": 40,
+    ".localdomain": 1,
+    ".lock": 479,
+    ".lockb": 5,
+    ".lockfile": 99,
+    ".log": 978,
+    ".ls": 1,
+    ".lua": 37,
+    ".lzma": 5,
+    ".m": 275,
+    ".m4a": 83,
+    ".m4r": 1,
+    ".mailchimp": 3,
+    ".mako": 2,
+    ".manifest": 46,
+    ".map": 1377,
+    ".markdown": 42,
+    ".markdown-it": 3,
+    ".marker": 7,
+    ".mat": 221,
+    ".mbd": 26,
+    ".mbox": 1,
+    ".mca": 70,
+    ".mcat": 2,
+    ".mcat-shm": 2,
+    ".mcat-wal": 2,
+    ".mcpb": 2,
+    ".md": 71706,
+    ".mdb": 2,
+    ".mdc": 75,
+    ".mdd": 1,
+    ".mdx": 161,
+    ".me": 8,
+    ".memory_aliases": 1,
+    ".mepj": 1,
+    ".mepx": 4,
+    ".merge_method": 1,
+    ".mesh": 1,
+    ".message": 1,
+    ".metadata": 28,
+    ".metal": 1,
+    ".metallib": 1,
+    ".mhd": 47,
+    ".misc": 4,
+    ".mit": 2,
+    ".mjs": 1634,
+    ".mk": 3,
+    ".mkv": 2,
+    ".ml": 2,
+    ".mli": 1,
+    ".mm": 2,
+    ".mmd": 2,
+    ".mnu": 31,
+    ".mo": 617,
+    ".mod": 20,
+    ".modulemap": 2,
+    ".mov": 111,
+    ".mp3": 2758,
+    ".mp4": 2600,
+    ".mpeg": 2,
+    ".mplstyle": 32,
+    ".mru": 1,
+    ".msgpack": 1,
+    ".msi": 1,
+    ".msrv": 1,
+    ".msstyles": 1,
+    ".mtimes": 1,
+    ".mts": 6,
+    ".musicdb": 2,
+    ".mustache": 10,
+    ".mxd": 9,
+    ".natvis": 1,
+    ".nc": 6,
+    ".net": 9,
+    ".network_queue": 1,
+    ".new": 2,
+    ".nib": 4,
+    ".nix": 18,
+    ".nl0jvy": 1,
+    ".nls": 151,
+    ".no": 1,
+    ".no_trailing_newline": 2,
+    ".node": 2,
+    ".notifdb": 1,
+    ".notifdb-wal": 1,
+    ".notzip": 1,
+    ".npy": 50,
+    ".npz": 50,
+    ".nsindex": 3,
+    ".nu": 14,
+    ".nuspec": 1,
+    ".nvim": 1,
+    ".o": 18,
+    ".obj": 31,
+    ".ocx": 10,
+    ".offsets": 12,
+    ".ogg": 5,
+    ".old": 108,
+    ".online": 1,
+    ".onnx": 2,
+    ".options": 12,
+    ".org": 8,
+    ".orig": 309,
+    ".original_backup": 2,
+    ".osascript": 1,
+    ".osx": 1,
+    ".otf": 18,
+    ".out": 2,
+    ".output": 69,
+    ".p12": 3,
+    ".p8": 3,
+    ".pack": 11,
+    ".pak": 223,
+    ".part": 4,
+    ".part-000": 2,
+    ".part-001": 2,
+    ".part001": 4,
+    ".part002": 4,
+    ".part003": 4,
+    ".part004": 3,
+    ".part005": 2,
+    ".part006": 2,
+    ".part007": 1,
+    ".patch": 7,
+    ".pb": 46,
+    ".pbm": 1,
+    ".pbtxt": 1,
+    ".pbxproj": 92,
+    ".pc": 10,
+    ".pck": 4,
+    ".pclean-fixed": 1,
+    ".pclean-recursive": 1,
+    ".pdb": 6,
+    ".pdf": 697,
+    ".pem": 89,
+    ".pfb": 18,
+    ".pftconfig": 1,
+    ".pfx": 3,
+    ".pgm": 2,
+    ".php": 1640,
+    ".pickle": 3,
+    ".pid": 13,
+    ".pigg": 3,
+    ".pkl": 18,
+    ".pl": 121,
+    ".plist": 1277,
+    ".plj": 17,
+    ".plugin": 11,
+    ".plus": 1,
+    ".pma": 2,
+    ".pnf": 3,
+    ".png": 45628,
+    ".po": 6,
+    ".podspec": 15,
+    ".policy": 7,
+    ".pony": 1,
+    ".pot": 7,
+    ".powers": 14829,
+    ".powersets": 1509,
+    ".pp": 1,
+    ".ppd": 5,
+    ".ppm": 2,
+    ".pptx": 24,
+    ".pre-curation-20260818": 1,
+    ".pre-lean-20260818": 1,
+    ".pre-plugin-cleanup-20260815": 1,
+    ".pri": 1,
+    ".prisma": 4,
+    ".pro": 6,
+    ".production": 3,
+    ".proj": 3,
+    ".project": 2,
+    ".prompt": 3,
+    ".properties": 168,
+    ".props": 2,
+    ".proptest-regressions": 1,
+    ".proto": 142,
+    ".ps1": 117,
+    ".psb": 37,
+    ".psd": 287,
+    ".psf": 2,
+    ".pt": 5,
+    ".pth": 23,
+    ".ptx": 1,
+    ".pub": 7,
+    ".pug": 3,
+    ".pv": 3,
+    ".pw": 1,
+    ".pxd": 125,
+    ".pxi": 58,
+    ".py": 92320,
+    ".py-bak": 5,
+    ".pyc": 2,
+    ".pyd": 2,
+    ".pyf": 18,
+    ".pyi": 12115,
+    ".python": 1,
+    ".python 5": 1,
+    ".pyw": 1,
+    ".pyx": 109,
+    ".qdrep": 1,
+    ".ql": 1,
+    ".qm": 15,
+    ".qmd": 133,
+    ".r": 7,
+    ".rar": 7,
+    ".ras": 1,
+    ".raw": 5,
+    ".rb": 56,
+    ".rbs": 1,
+    ".rc": 21,
+    ".re": 42,
+    ".react": 6,
+    ".readme": 1,
+    ".realm": 1,
+    ".recode": 1,
+    ".reg": 3,
+    ".resolved": 1,
+    ".resources": 5,
+    ".resx": 117,
+    ".retired-20260807": 1,
+    ".rev": 4,
+    ".rightfontmetadata": 676,
+    ".rkt": 1,
+    ".rlib": 27,
+    ".rmeta": 27,
+    ".rng": 2,
+    ".rs": 9506,
+    ".rsa": 3,
+    ".rsrc": 1,
+    ".rss": 62,
+    ".rst": 292,
+    ".rtf": 11,
+    ".rules": 5,
+    ".s": 975,
+    ".sample": 33,
+    ".sav": 95,
+    ".save": 6,
+    ".sbt": 1,
+    ".sbv": 1,
+    ".scala": 2,
+    ".scale": 1,
+    ".scm": 61,
+    ".scpt": 29,
+    ".scss": 37,
+    ".sdef": 1,
+    ".se": 2,
+    ".security": 1,
+    ".sendgrid": 5,
+    ".sentinel": 1,
+    ".seo_backup": 255,
+    ".service": 3,
+    ".session": 13,
+    ".settings": 2,
+    ".sfd": 1,
+    ".sg": 1,
+    ".sgi": 1,
+    ".sh": 3612,
+    ".sha": 2,
+    ".sha256": 171,
+    ".sha256sum": 1,
+    ".shadow": 22,
+    ".shadowindexarrays": 2,
+    ".shadowindexcompactdirectory": 2,
+    ".shadowindexdirectory": 2,
+    ".shadowindexgroups": 8,
+    ".shadowindexhead": 8,
+    ".shadowindexpositiontable": 2,
+    ".shadowindextermids": 2,
+    ".shtml": 1,
+    ".sig": 24,
+    ".sketch": 3,
+    ".skill": 7,
+    ".slim": 1,
+    ".sln": 7,
+    ".slurm": 1,
+    ".smk": 4,
+    ".snap": 13,
+    ".snapshot": 51,
+    ".snbackup": 11,
+    ".snk": 1,
+    ".sntheme": 4,
+    ".so": 742,
+    ".sol": 1,
+    ".source": 2,
+    ".spec": 6,
+    ".sql": 99,
+    ".sqlite": 37,
+    ".sqlite-shm": 21,
+    ".sqlite-wal": 21,
+    ".sqlite3": 2,
+    ".src": 1,
+    ".srt": 7,
+    ".sss": 1,
+    ".stache": 1,
+    ".state": 2,
+    ".std": 1,
+    ".stderr": 186,
+    ".stdlib": 1,
+    ".stl": 2,
+    ".stmt": 319,
+    ".storefront": 1,
+    ".storyboard": 118,
+    ".stp": 3,
+    ".strings": 2055,
+    ".sty": 93,
+    ".styl": 1,
+    ".sublime-build": 2,
+    ".sublime-color-scheme": 2,
+    ".sublime-keymap": 2,
+    ".sublime-project": 1,
+    ".sublime-settings": 2,
+    ".sublime-snippet": 28,
+    ".sublime-workspace": 1,
+    ".suck": 3,
+    ".sum": 12,
+    ".surgical-clean": 1,
+    ".svelte": 253,
+    ".svg": 7046,
+    ".svgx": 1,
+    ".swift": 446,
+    ".sym": 1,
+    ".synclock": 1,
+    ".sys": 16,
+    ".tab": 16,
+    ".tag": 14,
+    ".tar": 20,
+    ".targets": 2,
+    ".tcsh": 1,
+    ".tcshrc": 1,
+    ".tcss": 1,
+    ".team": 1,
+    ".tech": 1,
+    ".template": 66,
+    ".test": 25,
+    ".tex": 82,
+    ".texture": 12,
+    ".tf": 26,
+    ".tflite": 11,
+    ".tga": 57,
+    ".third-party": 1,
+    ".thirdparty": 1,
+    ".thm": 1153,
+    ".tif": 1,
+    ".tiff": 5,
+    ".tiktoken": 2,
+    ".timestamp": 1,
+    ".tl": 5,
+    ".tlb": 8,
+    ".tlo": 5,
+    ".tmlanguage": 8,
+    ".tmp": 7,
+    ".tmpl": 335,
+    ".tmpreferences": 8,
+    ".tmtheme": 1,
+    ".to": 2,
+    ".toc": 813,
+    ".token": 1,
+    ".toml": 1972,
+    ".toon": 1,
+    ".tp": 24,
+    ".tpl": 28,
+    ".tr": 2,
+    ".traineddata": 1,
+    ".transit": 4,
+    ".transition": 1,
+    ".trn": 2,
+    ".ts": 65896,
+    ".tsbuildinfo": 12,
+    ".tsv": 90,
+    ".tsx": 3809,
+    ".ttf": 1305,
+    ".tvdb": 2,
+    ".tw": 1,
+    ".twig": 1,
+    ".txt": 66910,
+    ".typed": 508,
+    ".types": 2,
+    ".types2": 1,
+    ".uk": 2,
+    ".ulyz": 2,
+    ".unit": 273,
+    ".unknown": 3,
+    ".unknown 4": 1,
+    ".updates": 4,
+    ".vala": 1,
+    ".vbs": 4,
+    ".version": 13,
+    ".video": 1,
+    ".vim": 2,
+    ".vscdb": 1,
+    ".vsixmanifest": 1,
+    ".vsx": 1,
+    ".vtt": 8,
+    ".vue": 23,
+    ".vxd": 10,
+    ".vxm9is": 1,
+    ".wasm": 26,
+    ".wav": 129,
+    ".webm": 19,
+    ".webmanifest": 6,
+    ".webp": 3532,
+    ".wfindex": 2,
+    ".wfindex-shm": 2,
+    ".wfindex-wal": 2,
+    ".wgsl": 15,
+    ".whl": 33,
+    ".wmv": 1,
+    ".woff": 231,
+    ".woff2": 1808,
+    ".wordpress": 7,
+    ".work": 3,
+    ".wxml": 1,
+    ".wxss": 1,
+    ".x": 1,
+    ".x86-64": 70,
+    ".xaml": 2,
+    ".xbm": 2,
+    ".xcconfig": 301,
+    ".xcodeproj": 1,
+    ".xcprivacy": 6,
+    ".xcscheme": 94,
+    ".xcsettings": 48,
+    ".xcworkspacedata": 151,
+    ".xib": 70,
+    ".xls": 1,
+    ".xlsm": 1,
+    ".xlsx": 79,
+    ".xlsx alias": 1,
+    ".xmind": 14,
+    ".xml": 1609,
+    ".xrc": 1,
+    ".xsd": 587,
+    ".xsh": 11,
+    ".xsl": 18,
+    ".xyz": 3,
+    ".xz": 15,
+    ".y": 1,
+    ".yaml": 3896,
+    ".yapf": 1,
+    ".yml": 1155,
+    ".ytdl": 1,
+    ".z": 3,
+    ".zi": 4,
+    ".zig": 1,
+    ".zip": 1175,
+    ".zsh": 717,
+    ".zsh-template": 1,
+    ".zsh-theme": 146,
+    ".zsh_history": 1,
+    ".zshrc": 1,
+    ".zshrc_env_perm_check": 1,
+    ".ztst": 1,
+    ".zunit": 3,
+    ".zwc": 42,
+    ".zxp": 7,
+    "[none]": 49209
+  },
+  "files": 1015223,
+  "generated_utc": "20260818T074409Z",
+  "home": "/Users/steven",
+  "pruned_roots": 4418,
+  "pruned_sample": [
+    {
+      "path": ".pytest_cache",
+      "reason": ".pytest_cache"
+    },
+    {
+      "path": ".ruff_cache",
+      "reason": ".ruff_cache"
+    },
+    {
+      "path": "Library",
+      "reason": "Library"
+    },
+    {
+      "path": ".github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gradle",
+      "reason": ".gradle"
+    },
+    {
+      "path": ".npm",
+      "reason": ".npm"
+    },
+    {
+      "path": ".cache",
+      "reason": ".cache"
+    },
+    {
+      "path": ".agent-skills/.pytest_cache",
+      "reason": ".pytest_cache"
+    },
+    {
+      "path": ".agent-skills/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".agent-skills/backups/agent-skills-20260815-024526/skills/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".agent-skills/backups/agent-skills-20260815-024526/skills/creative/structured-asset-pipeline/scripts/common/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/backups/agent-skills-20260815-024526/skills/taste-skill/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".agent-skills/deeptutor/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/chat/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/math_animator/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/math_animator/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/notebook/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/research/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/research/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/agents/research/utils/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/app/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/book/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/book/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/book/blocks/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/capabilities/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/config/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/core/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/events/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/knowledge/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/logging/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/logging/stats/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/multi_user/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/runtime/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/runtime/bootstrap/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/runtime/registry/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/config/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/llm/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/llm/provider_core/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/llm/provider_core/openai_responses/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/memory/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/model_selection/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/notebook/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/prompt/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/rag/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/session/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/setup/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/skill/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/services/storage/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/tools/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/tools/builtin/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/tools/prompting/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/tutorbot/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/tutorbot/utils/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor/utils/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/deeptutor/deeptutor_cli/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/skills/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".agent-skills/skills/.system/plugin-creator/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/skills/.system/plugin-creator/tests/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/skills/creative/structured-asset-pipeline/scripts/adapters/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/skills/creative/structured-asset-pipeline/scripts/common/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/skills/creative/structured-asset-pipeline/tests/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills/skills/taste-skill/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-06/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-06/skills/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-06/skills/taste-skill/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/.pytest_cache",
+      "reason": ".pytest_cache"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/backups/agent-skills-20260815-024526/skills/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/backups/agent-skills-20260815-024526/skills/creative/structured-asset-pipeline/scripts/common/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/backups/agent-skills-20260815-024526/skills/taste-skill/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/chat/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/math_animator/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/math_animator/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/notebook/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/research/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/research/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/agents/research/utils/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/app/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/book/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/book/agents/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/book/blocks/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/capabilities/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/config/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/core/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/events/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/knowledge/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/logging/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/logging/stats/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/multi_user/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/runtime/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/runtime/bootstrap/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/runtime/registry/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/config/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/llm/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/llm/provider_core/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/llm/provider_core/openai_responses/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/memory/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/model_selection/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/notebook/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/prompt/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/rag/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/session/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/setup/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/skill/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/services/storage/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/tools/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/tools/builtin/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/tools/prompting/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/tutorbot/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/tutorbot/utils/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor/utils/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/deeptutor/deeptutor_cli/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/.system/plugin-creator/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/.system/plugin-creator/tests/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/creative/structured-asset-pipeline/scripts/adapters/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/creative/structured-asset-pipeline/scripts/common/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/creative/structured-asset-pipeline/tests/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".agent-skills-backup-2026-08-18/skills/taste-skill/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".bun/install/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".bundle/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".cargo/registry/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".cargo/registry/index/index.crates.io-1949cf8c6b5b557f/.cache",
+      "reason": ".cache"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/arc-swap-1.9.2/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/asn1-0.24.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/aws-smithy-runtime-1.12.0/src/client/identity/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.22.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/base64-0.23.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/byteorder-1.5.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bytes-utils-0.1.4/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cc-1.3.0/src/target",
+      "reason": "target"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cc-1.4.0/src/target",
+      "reason": "target"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cfg-if-1.0.4/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cmake-0.1.58/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/either-1.16.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/equivalent-1.0.2/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/h2-0.3.27/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/h2-0.4.15/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hex-0.4.3/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-0.2.12/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-1.4.2/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-body-0.4.6/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/httparse-1.10.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/httpdate-1.0.3/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hybrid-array-0.4.13/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-rustls-0.24.2/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/hyper-util-0.1.20/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/indexmap-2.14.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/itoa-1.0.18/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/jobserver-0.1.35/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.33/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/once_cell-1.21.4/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/openssl-probe-0.2.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/openssl-sys-0.9.117/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/outref-0.5.2/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pem-4.0.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pkg-config-0.3.33/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/proc-macro2-1.0.107/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-async-runtimes-0.29.0/.githooks",
+      "reason": ".githooks"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/pyo3-async-runtimes-0.29.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/quote-1.0.47/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r-efi-6.0.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc-hash-2.1.3/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustc_version-0.4.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustversion-1.0.23/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustversion-1.0.23/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ryu-1.0.23/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sct-0.7.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/semver-1.0.28/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.150/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_urlencoded-0.7.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/shlex-2.0.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/subtle-2.6.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/target-lexicon-0.13.5/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-1.0.69/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-1.0.69/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.19/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tokio-rustls-0.24.1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/try-lock-0.2.5/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.24/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/untrusted-0.9.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/vcpkg-0.2.15/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/version_check-0.9.5/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasi-0.11.1+wasi-snapshot-preview1/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/wasm-bindgen-0.2.126/src/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xmlparser-0.13.6/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cargo/registry/src/index.crates.io-1949cf8c6b5b557f/zmij-1.0.23/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".claude/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".claude/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".claude/plugins/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".claude/plugins/marketplaces/agentsys/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".claude/plugins/marketplaces/agentsys/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".claude/plugins/marketplaces/agentsys/agent-knowledge/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".claude/plugins/marketplaces/claude-code-skills/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".claude/plugins/marketplaces/claude-code-skills/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".cline/data/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".codex/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".codex/.tmp/bundled-marketplaces/openai-bundled/plugins/browser/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".codex/.tmp/bundled-marketplaces/openai-bundled/plugins/chrome/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".codex/.tmp/marketplaces/agentsys/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".codex/.tmp/marketplaces/agentsys/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".codex/.tmp/marketplaces/claude-plugins-official/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".codex/.tmp/marketplaces/claude-plugins-official/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".codex/.tmp/plugins/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".codex/.tmp/plugins/plugins/render/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".codex/plugin-cache-quarantine-20260815/gmail/0.1.8/tests/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".codex/plugin-cache-quarantine-20260815/linkedin-animated-infographics/3.2.2/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".codex/plugin-cache-quarantine-20260815/openai-templates/0.1.1/tests/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".codex/plugins/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".codex/plugins/.marketplace-plugin-source-staging/marketplace-plugin-source-OMnHdn/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".codex/plugins/.marketplace-plugin-source-staging/marketplace-plugin-source-v0yVVN/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".codex/plugins/.marketplace-plugin-source-staging/marketplace-plugin-source-z3n2nO/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".config/changelogs/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".config/cheat/cheatsheets/community/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".config/cheat/cheatsheets/community/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".config/gcloud/virtenv/lib/python3.13/site-packages/pip/_internal/operations/build",
+      "reason": "build"
+    },
+    {
+      "path": ".config/poolside/skills/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".config/raycast/extensions/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".config/yarn/global/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/extensions/agsoft.claude-history-viewer-0.6.6-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/andrepimenta.claude-code-chat-2.2.0-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/anysphere.cursorpyright-1.0.12/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/breaking-brake.cc-wf-studio-3.36.0-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/breaking-brake.cc-wf-studio-3.36.0-universal/src/webview/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/claudius.classic-terminal-0.0.6-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/donjayamanne.githistory-0.6.20-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/es6kr.claude-sessions-0.4.12-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/esbenp.prettier-vscode-12.4.0-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/guodongsun.vscode-git-cruise-0.2.6-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/hiztam.codex-history-viewer-2.9.1-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/hiztam.codex-history-viewer-2.9.1-universal/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/extensions/huntertran.auto-markdown-toc-3.0.12-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/lang2hong.githd-2.5.6-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/magicstack.magicpython-1.1.1-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/mechatroner.rainbow-csv-3.24.1-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/mermaidchart.vscode-mermaid-chart-2.7.5-universal/target",
+      "reason": "target"
+    },
+    {
+      "path": ".cursor/extensions/mermaidchart.vscode-mermaid-chart-2.7.5-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/mermaidchart.vscode-mermaid-chart-2.7.5-universal/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cursor/extensions/mermaidchart.vscode-mermaid-chart-2.7.5-universal/webview/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/extensions/mikoz.black-py-1.0.4-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/attr/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/attrs/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/black/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/blib2to3/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/blib2to3/pgen2/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/cattrs/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/cattrs/gen/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/click/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/lsprotocol/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/packaging/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/pathspec/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/pathspec/patterns/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/platformdirs/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/pygls/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/pygls/lsp/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/pygls/protocol/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/libs/pygls/workspace/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.black-formatter-2025.2.0-universal/bundled/tool/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.debugpy-2026.6.0-darwin-x64/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/jedilsp/jedi/third_party/django-stubs/django-stubs/core/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/python/importlib_metadata/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/python/importlib_metadata/compat/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/python/packaging/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/python/tomli/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/python/zipp/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/ms-python.python-2025.6.1-darwin-x64/python_files/lib/python/zipp/compat/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".cursor/extensions/myoontyee.claude-code-exporter-0.8.16-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/nguyenngoclong.terminal-keeper-1.2.1-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/nskha.perplexity-vscode-0.8.61-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/repreng.csv-1.3.0-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/saoudrizwan.claude-dev-4.1.6-universal/legacy/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/saoudrizwan.claude-dev-4.1.6-universal/legacy/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/extensions/saoudrizwan.claude-dev-4.1.6-universal/legacy/webview-ui/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cursor/extensions/saoudrizwan.claude-dev-4.1.6-universal/next/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/saoudrizwan.claude-dev-4.1.6-universal/next/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/extensions/saoudrizwan.claude-dev-4.1.6-universal/next/webview-ui/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cursor/extensions/shengsuan-cloud.cline-shengsuan-3.89.3-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/shengsuan-cloud.cline-shengsuan-3.89.3-universal/webview-ui/build",
+      "reason": "build"
+    },
+    {
+      "path": ".cursor/extensions/specstory.specstory-vscode-2.0.0-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/techer.open-in-browser-2.0.0-universal/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".cursor/extensions/vishalguptax.claude-manager-2.8.1-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/extensions/yzhang.markdown-all-in-one-3.6.2-universal/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".cursor/plugins/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".cursor/projects/Users-steven-Downloads-Compressed-MoneyPrinterPlus-main/canvases/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/projects/Users-steven-hermes/canvases/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/projects/var-folders-q-2zkrcf0x05q9q0gyy05yx28w0000gn-T-001495db-414a-4998-8a0d-d739856730d0/canvases/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/projects/var-folders-q-2zkrcf0x05q9q0gyy05yx28w0000gn-T-08c80c90-cafd-46f0-be5f-cb3f960e5d6a/canvases/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".cursor/projects/var-folders-q-2zkrcf0x05q9q0gyy05yx28w0000gn-T-b6893655-fac2-48f2-8af0-b5d652c0d61f/canvases/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".dotfiles/cheat/cheatsheets/community/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".dotfiles/cheat/cheatsheets/community/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".eigent/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".eigent/browser_profiles/profile_user_login/Partitions/user_login/Cache",
+      "reason": "Cache"
+    },
+    {
+      "path": ".eigent/browser_profiles/profile_user_login/Partitions/user_login/Shared Dictionary/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".eigent/browser_profiles/profile_user_login/Shared Dictionary/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".gem/ruby/2.6.0/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".gemini/antigravity-cli/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/324c74c8-c5a6-4b6d-bd0a-578a60fd8f7f/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/34a7eb42-a3dc-4a26-bd82-08241f42288d/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/49d49b50-2323-488f-8c74-82146bd6b3bc/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/4c6cbed7-1cdb-4ab0-940b-70e5f7a72a1e/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/5ac1ea2f-fad8-4979-a4b1-82f8b03df91e/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/6a0f5dca-4fe2-4adc-9d2a-452e0cabe90e/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/769a11fc-f8d7-4c31-bd72-31505b9cd7f8/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/96f265a0-771e-4d18-9831-2572c93a31a7/scratch/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/b809cfb8-d643-4d85-9961-75de74911966/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/bcfb914a-f4c6-48f0-8974-9f870669d02f/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/c24b5b90-b34b-4325-93f2-2e76ef0d4fce/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/brain/fa807855-33c1-4e6c-a8aa-7f0503b0494e/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/agent-creator/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/code-review/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/code-review/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/gemini-cli-git/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/gemini-cli-prompt-library/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/my-code-analyzer/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/refactor/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/run-long-command/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/run-long-command/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/skill-porter/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/supremepower/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/antigravity-cli/plugins/supremepower/mcp-server/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".gemini/backups/re-ole-20260415/.qwen/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/backups/re-ole-20260415/.qwen/superpowers/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/backups/re-ole-20260415/.qwen/superpowers/4.2.0/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/agent-creator/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/astronomer-data/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/astronomer-data/skills/analyzing-data/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".gemini/config/plugins/chrome-devtools-mcp/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/code-review/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/code-review/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/coderabbit/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/enhance/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/enhance/agent-knowledge/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/extension-browser/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".gemini/config/plugins/extension-browser/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/gemini-cli-git/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/gemini-cli-prompt-library/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/learn/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/learn/agent-knowledge/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/mojo/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/my-code-analyzer/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/next-task/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/next-task/agent-knowledge/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/perf/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/perf/agent-knowledge/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/refactor/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/run-long-command/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".gemini/config/plugins/run-long-command/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/skill-curator/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/skill-porter/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/config/plugins/skillers/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/sync-docs/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/sync-docs/agent-knowledge/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/config/plugins/system-prompt-curator/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/extensions/agent-creator/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/code-review/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/extensions/code-review/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/extension-browser/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".gemini/extensions/extension-browser/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/gemini-cli-git/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/gemini-cli-prompt-library/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/my-code-analyzer/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/refactor/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/run-long-command/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".gemini/extensions/run-long-command/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/extensions/skill-porter/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/history/claude/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/history/once-ui-app/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/history/opencode/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".gemini/supremepower/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".gemini/supremepower/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".gemini/supremepower/mcp-server/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".grok/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".grok/marketplace-cache/13ed29d0831c181b/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".grok/marketplace-cache/13ed29d0831c181b/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".grok/marketplace-cache/783232b622f8182e/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".grok/marketplace-cache/783232b622f8182e/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".grok/marketplace-cache/c6b314fa671daf8c/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".grok/marketplace-cache/c6b314fa671daf8c/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".grok/marketplace-cache/d9b858f3b834e604/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".grok/marketplace-cache/d9b858f3b834e604/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".harbor/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".harbor/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".hermes/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".hermes/hermes-agent/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".hermes/hermes-agent/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/.github",
+      "reason": ".github"
+    },
+    {
+      "path": ".hermes/hermes-agent/venv",
+      "reason": "venv"
+    },
+    {
+      "path": ".hermes/hermes-agent/.git",
+      "reason": ".git"
+    },
+    {
+      "path": ".hermes/hermes-agent/acp_adapter/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/agent/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/agent/lsp/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/agent/pet/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/agent/proxy_sources/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/agent/secret_sources/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/agent/transports/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/apps/desktop/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".hermes/hermes-agent/cron/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/gateway/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/gateway/platforms/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/hermes_cli/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/hermes_cli/dashboard_auth/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/hermes_cli/observability/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/hermes_cli/subcommands/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/browser/browser_use/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/browser/browserbase/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/browser/firecrawl/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/dashboard_auth/basic/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/dashboard_auth/drain/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/dashboard_auth/nous/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/dashboard_auth/self_hosted/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/hermes-achievements/dashboard/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/deepinfra/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/fal/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/krea/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/openai/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/openai-codex/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/openrouter/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/image_gen/xai/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/kanban/dashboard/dist",
+      "reason": "dist"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/memory/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/memory/honcho/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/actual/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/ai-gateway/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/alibaba/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/alibaba-coding-plan/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/anthropic/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/arcee/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/azure-foundry/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/bedrock/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/copilot/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/copilot-acp/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/custom/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/deepinfra/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/deepseek/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/fireworks/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/gemini/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/gmi/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/huggingface/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/kilocode/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/kimi-coding/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/minimax/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/nous/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/novita/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/nvidia/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/ollama-cloud/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/openai-codex/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/opencode-zen/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/openrouter/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/qwen-oauth/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/stepfun/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/upstage/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/vertex/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/xai/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/xiaomi/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/model-providers/zai/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/platforms/a2a/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/spotify/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/video_gen/deepinfra/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/video_gen/fal/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/video_gen/xai/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/brave_free/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/ddgs/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/exa/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/firecrawl/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/parallel/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/searxng/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/tavily/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/plugins/web/xai/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/providers/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/tests-js/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".hermes/hermes-agent/tools/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/tools/computer_use/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/tools/environments/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/hermes-agent/ui-tui/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".hermes/hermes-agent/web/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".hermes/lsp/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".hermes/plugins/orca-status/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/skills/creative/pixel-art/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/skills/note-taking/notebooklm-consolidation/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hermes/skills/research/grounded-citations/scripts/__pycache__",
+      "reason": "__pycache__"
+    },
+    {
+      "path": ".hyper_plugins/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".hyper_plugins/node_modules",
+      "reason": "node_modules"
+    },
+    {
+      "path": ".langcli/cache",
+      "reason": "cache"
+    },
+    {
+      "path": ".langcli/plugins/cache",
+      "reason": "cache"
+    }
+  ],
+  "role_counts": {
+    "archive-or-installer": 1418,
+    "authored-or-text": 722794,
+    "directory": 189459,
+    "file": 153761,
+    "generated-or-runtime": 11,
+    "hidden-directory": 1937,
+    "hidden-file": 5514,
+    "media": 118776,
+    "private-runtime-path": 15105,
+    "sensitive-path": 75
+  },
+  "rows": 1208850,
+  "scope": {
+    "follow_symlinks": false,
+    "path_only_sensitive_names": [
+      ".aws",
+      ".azure",
+      ".config/gcloud",
+      ".env",
+      ".env.development",
+      ".env.local",
+      ".env.production",
+      ".envrc",
+      ".gnupg",
+      ".kube",
+      ".ssh",
+      "Cookies",
+      "Cookies-journal",
+      "History",
+      "Login Data",
+      "Web Data"
+    ],
+    "read_content": false,
+    "read_sensitive_content": false,
+    "recursive_prunes": [
+      ".cache",
+      ".cargo/registry",
+      ".git",
+      ".gradle",
+      ".hg",
+      ".mypy_cache",
+      ".npm",
+      ".pnpm-store",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".svn",
+      ".tox",
+      ".venv",
+      ".yarn",
+      "Cache",
+      "Caches",
+      "DerivedData",
+      "Library",
+      "__pycache__",
+      "bower_components",
+      "build",
+      "cache",
+      "dist",
+      "node_modules",
+      "target",
+      "venv"
+    ]
+  },
+  "term_group_counts": {
+    "agent": 164962,
+    "automation": 19371,
+    "creative": 154311,
+    "mcp": 9934,
+    "memory_rag": 11901,
+    "noi": 3017,
+    "product": 44160,
+    "provenance": 5204
+  },
+  "top_level_counts": {
+    "Users": 1208850
+  }
+}

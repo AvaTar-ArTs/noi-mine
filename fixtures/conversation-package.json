@@ -1,0 +1,8 @@
+{
+  "schema_version": "0.1",
+  "source": {"provider": "Noi", "session": "fixture-session"},
+  "messages": [
+    {"role": "user", "content": "Create a redacted continuity package for this research handoff.", "timestamp": "2026-08-18T12:00:00Z"},
+    {"role": "assistant", "content": "The package should preserve provenance and avoid private database ingestion."}
+  ]
+}
